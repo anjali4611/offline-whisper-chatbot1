@@ -1,0 +1,10 @@
+whisper
+SpeechRecognition
+pyttsx3
+torch
+numpy
+soundfile
+librosa
+pyaudio
+tk
+ffmpeg-python
